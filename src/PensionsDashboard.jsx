@@ -240,7 +240,7 @@ export default function PensionsDashboard() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   
-  const API_BASE = 'https://pensions-obligations-api.onrender.com';
+  const API_BASE = 'https://pensions-api-deploy.vercel.app';
   const API_KEY = 'dev_45black_2024';
   
   useEffect(() => {
